@@ -1,0 +1,29 @@
+# Descriptif
+SceneLoad permet de charger une scène par son nom, ou son index dans la liste des BuildSettings.
+
+## Méthodes
+### `void LoadScene(string sceneName)`
+**Nom:** LoadScene
+
+**Paramètres d'entrée:**<br>
+_sceneName :_ le nom de la scène à charger, exemple `level01`
+
+**Paramètre de sortie:**<br>
+_aucun_<br>
+
+**Exemple:**<br>
+![](https://i.imgur.com/BknfYw7.png)
+
+Si l'évènement transmet un paramètre du même type que le paramètre d'entrée (ici donc un string/texte), il est possible de faire un appel avec paramètre dynamique (=celui transmis par l'évenement) 
+
+### `void LoadScene(int sceneIndex)`
+**Nom:** LoadScene
+
+**Paramètres d'entrée:**<br>
+_sceneIndex :_ l'index de la scène à charger, exemple `0`
+
+**Paramètre de sortie:**<br>
+_aucun_<br>
+
+**Exemple:**<br>
+![](https://i.imgur.com/mTdiij0.png)
