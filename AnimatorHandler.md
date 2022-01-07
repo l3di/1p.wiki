@@ -26,7 +26,7 @@ Permet d'indiquer le nom du paramètre dont on pourra changer le contenu avec un
 **Paramètre de sortie:**<br>
 _aucun_<br>
 
-### `void ApplyValueToSetParameter(____________)`
+### `void ApplyValueToSetParameter(_______ value)`
 
 **Nom:** SetParameterID
 
