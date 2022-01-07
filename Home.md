@@ -69,7 +69,7 @@ Si nous fonctionnons comme dans l'exemple précédent et souhaitons indiquer man
 
 ### Dynamic Parameter
 
-Si la méthode que nous appelons prend le même type de paramètre, que celui fourni par notre évènement, nous également le choix d'utiliser ce que l'évènement nous fourni et de le transmettre à la méthode. Nous parlons alors d'un appel avec paramètre dynamique (car il change en fonction de ce que l'évènement fourni). L'ensemble des méthodes du composant choisi, dont le paramètre correspond au type du paramètre de l'évènement sont regroupé en haut de liste.
+Si la méthode que nous appelons prend le même type de paramètre, que celui fourni par notre évènement, nous avons également le choix d'utiliser ce que l'évènement nous fourni. C'est alors ce que l'évènement fourni qui est transmis à la méthode plutôt qu'une valeur fixe/static. Nous parlons alors d'un appel avec paramètre dynamique (car il change en fonction de ce que l'évènement fourni). L'ensemble des méthodes du composant choisi, dont le paramètre correspond au type du paramètre de l'évènement sont regroupé en haut de liste.
 
 ![](https://i.imgur.com/x89uECd.png)
 
