@@ -77,6 +77,7 @@ Ce qui, après sélection est représenté ainsi:
 
 ![](https://i.imgur.com/MzCtJFb.png)<br>
 
-**Remarquez l'absence d'un champ de saisie, contrairement à sa version static !**
+**Remarquez l'absence d'un champ de saisie, contrairement à sa version static !**<br>
+Elle n'est plus présente car le contenu vient de l'évènement et n'est plus renseigné manuellement.
 
 # Scriptable Objects
