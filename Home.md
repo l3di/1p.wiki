@@ -81,3 +81,17 @@ Ce qui, après sélection est représenté ainsi:
 Elle n'est plus présente car le contenu vient de l'évènement et n'est plus renseigné manuellement.
 
 # Scriptable Objects
+Le concept du scriptable object (SO) est de permettre une interconnexion souple entre différents scripts, en stockant une valeur dans un fichier de nos ressources. Et de renseigner ce fichier sur les scripts qui en ont besoin.
+
+Par exemple, plutôt que votre Player transmette directement ses points de vie:
+* à l'interface graphique pour afficher à l'écran
+* au GameManager pour éventuellement détecter une Game Over
+* au SoundManager pour adapter le rythme de la musique à vos point de vies;
+
+Le player ira plutot sauvegarder ses points de vie dans une fichier.
+Et on renseigne le même fichier sur notre interface, notre GameManager et notre SoundManager.
+De cette façon, chacun pourra accéder à l'information nécessaire.
+
+Par contre, on pourra facilement à tout moment changer cela et plutôt mettre le fichier correspondant par exemple à notre Mana au SoundManager pour changer le rythme en fonction de notre quantité de Mana plutôt que notre vie restante.
+
+![](https://i.imgur.com/2uaDGgw.png)
