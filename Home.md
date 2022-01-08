@@ -83,15 +83,34 @@ Elle n'est plus présente car le contenu vient de l'évènement et n'est plus re
 # Scriptable Objects
 Le concept du scriptable object (SO) est de permettre une interconnexion souple entre différents scripts, en stockant une valeur dans un fichier de nos ressources. Et de renseigner ce fichier sur les scripts qui en ont besoin.
 
-Par exemple, plutôt que votre Player transmette directement ses points de vie:
-* à l'interface graphique pour afficher à l'écran
+Traditionnellement votre Player transmet directement ses points de vie:
+* à la jauge dans notre interface graphique
 * au GameManager pour éventuellement détecter une Game Over
 * au SoundManager pour adapter le rythme de la musique à vos point de vies;
 
-Le player ira plutot sauvegarder ses points de vie dans une fichier.
-Et on renseigne le même fichier sur notre interface, notre GameManager et notre SoundManager.
-De cette façon, chacun pourra accéder à l'information nécessaire.
+![](https://i.imgur.com/tdYuIfP.png)
 
-Par contre, on pourra facilement à tout moment changer cela et plutôt mettre le fichier correspondant par exemple à notre Mana au SoundManager pour changer le rythme en fonction de notre quantité de Mana plutôt que notre vie restante.
+Avec le ScriptableObject, l'idée est d'éviter cette interconnexion codée "en dur", et de plutôt sauvegarder ses points de vie dans une fichier. Ce qui sera représenté comme suit:
+
+![](https://i.imgur.com/5Ou7w1P.png)
+
+Ce fichier est différent en fonction du type d'information que l'on souhaite y stocker (vrai/faux, une valeur numérique, un mot, une liste de mots), mais n'est sinon pas spécifique à un usage. Imaginez-le comme un fichier dont le type de contenu est prédéfini (un chiffre, un mot, un casé à cocher). Et la signification de ce qu'il contient sera uniquement visible par le nom qu'on donne au fichier.<br>
+Notre niveau de mana et nos points de vie sont représenté par le même type d'information: un nombre entier. La seule chose qui nous indique la signification du chiffre sera le nom que l'on donne au fichier.
+
+![](https://i.imgur.com/bu7GHaC.png)![](https://i.imgur.com/ZNDUwF9.png)
+
+On viendra donc sauvegarder nos points de vie et notre mana dans ces 2 fichiers.
+Disons que pour l'instant nous décidons que notre jauge, le GameOver et le rythme du jeu soient liés aux points de vie restant de notre player.
+On viendra donc renseigner le fichier playerHP sur
+* notre jauge
+* le GameManager pour détecter un GameOver
+* le SoundManager pour adapter le rythme du jeu.
 
 ![](https://i.imgur.com/2uaDGgw.png)
+
+De cette façon, chacun des composants pourra accéder à l'information nécessaire: la vie de notre player.
+
+Par contre, on pourra facilement à tout moment changer cela et plutôt mettre le fichier correspondant par exemple à notre Mana sur notre jauge pour qu'elle affiche notre Mana, plutôt que notre vie.
+
+![](https://i.imgur.com/XjXYRHU.png)
+
