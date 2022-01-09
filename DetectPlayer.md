@@ -17,10 +17,14 @@ Il faut que sur le player, le Tag soit mis à `Player`.
 
 # Paramétrage
 
-![](https://i.imgur.com/YxF5wLo.png)
+![](https://i.imgur.com/rEq1p2R.png)
 
 ## On Player Enter
-Ici vous pouvez ajouter toutes les tâches à éxécuter lors de la détection du player.
+Ici vous pouvez ajouter toutes les tâches à exécuter quand votre player rentre dans la zone.
+L'évenement ne fourni pas de paramètre, il n'y a donc pas d'appels dynamiques de disponibles. (voir intro)
+
+## On Player Exit
+Ici vous pouvez ajouter toutes les tâches à exécuter quand votre player sort de la zone.
 L'évenement ne fourni pas de paramètre, il n'y a donc pas d'appels dynamiques de disponibles. (voir intro)
 
 ## Only Work Once
