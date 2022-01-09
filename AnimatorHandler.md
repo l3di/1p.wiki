@@ -1,5 +1,5 @@
 # Descriptif
-Modifier un paramètre de votre animator (et donc pouvoir changer d'état).
+Permet de modifier un paramètre de l'animator qui se trouve sur le même objet que ce script (et donc pouvoir changer d'état).
 
 ## Particularité
 Pour modifier un paramètre de notre animator, nous avons normalement besoin de transmettre 2 informations:
