@@ -3,7 +3,7 @@ Modifier un paramètre de votre animator (et donc pouvoir changer d'état).
 
 ## Particularité
 Pour modifier un paramètre de notre animator, nous avons normalement besoin de transmettre 2 informations:
-1/ le nom du paramètre à charger
+1/ le nom du paramètre à changer
 2/ la nouvelle valeur pour ce paramètre
 
 Les évènements Unity sont dans l'éditeur cependant limité à 1 paramètre.
