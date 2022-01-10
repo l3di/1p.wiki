@@ -101,7 +101,7 @@ Permet de compter ou décompter du temps, en combinaison avec le composant Float
 * Un collider paramétré comme trigger (isTrigger coché)
 
 ### Paramétrage
-**checkpoint Object** : Le scriptableObject de type Vector3Object qui contient la valeur de position du dernier checkpoint (obligatoire)
+**checkpoint Object** : Le scriptableObject de type Vector3Object qui contient la valeur de position du dernier checkpoint (obligatoire)<br>
 **OnPlayerEnter/OnPlayerExit** : Vous permettant de déclencher d'autres actions que la sauvegarde automatique de la position du checkpoint
 
 ### Actions disponibles
