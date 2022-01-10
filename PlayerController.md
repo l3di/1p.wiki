@@ -18,9 +18,14 @@ Pour l'utiliser:
 
 ![](https://i.imgur.com/Lc08p7P.png)
 
-Ne vous inquiétez pas si il y a des états pour lesquels vous n'avez pas d'animations. Si la fonctionnalité n'est pas accessible, l'animation correspondante ne sera jamais utilisée.
+Ne vous inquiétez pas si il y a des états pour lesquels vous n'avez pas d'animations. Si la fonctionnalité n'est pas accessible:
+* le clip d'animation correspondant ne sera jamais utilisée.
+* l'input correspondant ne sera jamais utilisé.
 
-ex. si allowSliding est desactivé, l'animation de l'état Sliding ne sera jamais joué.
+ex. si allowSliding est desactivé:
+* l'animation de l'état Sliding ne sera jamais joué.
+* l'id de l'input dans SlidingInputName ne sera jamais recherché dans l'Input Manager.
+
 ![](https://i.imgur.com/Rxryqmo.png)
 
 ## Définir le sol
@@ -38,6 +43,8 @@ Après, sur votre PlayerController, sous GROUND choisir le même layer dans la l
 
 Les champs _____InputName, sont des noms d'input que vous pouvez retrouver dans l'Input Manager.
 Il faut donc créer les input nécessaire dans le Input Manager (Edit > Project Settings > Input Manager)<br>
+Les nom d'input d'action non activé (ex. allowDashing) ne seront pas recharhcé dans l'input Manager.<br>
+Si vous n'utilisez pas de Dash, inutile donc de prévoir un input correspondant dans l'Input Manager.
 
 ![](https://i.imgur.com/lpSEdpf.png)
 
