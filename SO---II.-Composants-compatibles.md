@@ -83,7 +83,7 @@ Permet de compter ou décompter du temps, en combinaison avec le composant Float
 
 **Base Value In Seconds (float)**  :  Valeur de départ
 
-**Launch On Start (bool)**  :  Démarrer dès le lancement (automatique), si faux il faut lancer le timer manuellement (avec la méthode StartTimer).
+**Launch On Start (bool)**  :  Démarrer dès le lancement (automatique), si faux il faut lancer le timer manuellement (avec la méthode `StartTimer`).
 
 ### Actions disponibles
 `StartTimer`
@@ -98,11 +98,11 @@ Permet de compter ou décompter du temps, en combinaison avec le composant Float
 * Permet d'appliquer cette position sur l'objet de votre choix avec la méthode `ResetPosition`
 
 ### Prérequis
-* Un collider paramétré comme trigger (isTrigger coché)
+* Un collider paramétré comme trigger (`isTrigger` coché)
 
 ### Paramétrage
 **checkpoint Object** : Le scriptableObject de type Vector3Object qui contient la valeur de position du dernier checkpoint (obligatoire)<br>
-**OnPlayerEnter/OnPlayerExit** : Vous permettant de déclencher d'autres actions que la sauvegarde automatique de la position du checkpoint
+**OnPlayerEnter/OnPlayerExit** : Évènements vous permettent de déclencher d'autres actions que la sauvegarde automatique de la position du checkpoint
 
 ### Actions disponibles
 `SavePosition` : Sauvegarde la position du checkpoint actuel (automatique quand le player rentre dans le trigger).<br>
