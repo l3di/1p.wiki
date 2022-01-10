@@ -34,6 +34,29 @@ Valeur cible à atteindre<br>
 **is Counting Up Value:**<br>
 Est-ce que qu'on incremente la valeur jusqu'à la valeur cible? (en somme est-ce qu'on doit détecter si on passe au dessus ou en dessous de cette valeur)
 
+## Use_____Resource
+_variantes: UseFloatResource, UseIntResource, UseBoolResource, UseStringResource_
+
+Permet de vérifier si on a certaines ressources (peut être des éléments collectés) stockés dans un ScriptableObject, et de les utiliser le cas échéant. Si plusieurs types de ressources sont nécessaires, enchainez les vérifications de disponibilité `Has(___)` avant d'enchainer les utilisation/consommation `Use(___)`.
+
+![](https://i.imgur.com/hnF3dkg.png)
+
+### Paramétrage
+
+**Resource To Use:** <br>
+Le scriptable object de ce que l'on souhaite utiliser ou vérifier la disponibilité<br>
+
+**OnAvailable:** <br>
+Évènement déclenché quand la vérification de disponibilité constat que la ressource est bien disponible<br>
+
+**OnUsageSucceeded:**<br>
+Évènement déclenché quand la vérification de disponibilité et l'utilisation des ressources demandées ont pu d'effectuer avec succès.
+
+### Méthodes disponibles
+`Has(___)`: permet de vérifier la disponibilité de la ressources (en quantité suffisante, si nécessaire). En cas de réussite l'évènement `onAvailable` est déclenchée.<br>
+`Use(___)`: Vérifie la disponibilité et utilise (soustrait la quantité demandée) de la ressource. En cas de réussite l'évènement `onUsageSucceeded` est déclenchée<br>
+
+
 # Specifique
 ## Scoring
 ![](https://i.imgur.com/twMrTtZ.png)
