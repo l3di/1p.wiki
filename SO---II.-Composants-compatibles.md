@@ -90,3 +90,20 @@ Permet de compter ou décompter du temps, en combinaison avec le composant Float
 `Resume`
 `Stop`
 `ResetTime`
+
+## CheckPoint
+![](https://i.imgur.com/loqyXZK.png)
+### Description
+* Sauvegarde la position du checkpoint dans un Vector3Object quand le player passe dans le Trigger.<br>
+* Permet d'appliquer cette position sur l'objet de votre choix avec la méthode `ResetPosition`
+
+### Prérequis
+* Un collider paramétré comme trigger (isTrigger coché)
+
+### Paramétrage
+**checkpoint Object** : Le scriptableObject de type Vector3Object qui contient la valeur de position du dernier checkpoint (obligatoire)
+**OnPlayerEnter/OnPlayerExit** : Vous permettant de déclencher d'autres actions que la sauvegarde automatique de la position du checkpoint
+
+### Actions disponibles
+`SavePosition` : Sauvegarde la position du checkpoint actuel (automatique quand le player rentre dans le trigger).<br>
+`ResetPosition` : Applique la dernière position sauvegardée à l'objet renseigné.
