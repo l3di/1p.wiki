@@ -52,7 +52,7 @@ Le scriptable object de ce que l'on souhaite utiliser ou vérifier la disponibil
 **OnUsageSucceeded:**<br>
 Évènement déclenché quand la vérification de disponibilité et l'utilisation des ressources demandées ont pu d'effectuer avec succès.
 
-### Méthodes disponibles
+### Actions disponibles
 `Has(___)`: permet de vérifier la disponibilité de la ressources (en quantité suffisante, si nécessaire). En cas de réussite l'évènement `onAvailable` est déclenchée.<br>
 `Use(___)`: Vérifie la disponibilité et utilise (soustrait la quantité demandée) de la ressource. En cas de réussite l'évènement `onUsageSucceeded` est déclenchée<br>
 
