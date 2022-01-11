@@ -39,6 +39,17 @@ Vous pouvez créer ce Layer en haut à droite de votre gameObject, en Appuyant s
 Pour les prochains objets, vous le trouverez directement dans la liste déroulante (cf. image ci-dessus).
 Après, sur votre PlayerController, sous GROUND choisir le même layer dans la liste déroulante **Ground Mask**
 
+![](https://i.imgur.com/wxo9gt8.png)
+
+Finalement, par default, je ne considère une surface comme un sol que si elle est plate, afin de pouvoir différentier un sol d'un mur.
+Un sol plat a une normale (direction perpendiculaire à la surface) à 90°.
+Afin de permettre l'utilisation de pente, et que cette pente soit considéré comme un sol vous pouvez indiquer l'orientation de la normale de la surface pouvant être considéré comme un sol.
+
+![](https://i.imgur.com/sKfPf3e.png)
+
+Un sol plat a une normale (direction perpendiculaire à la surface) à 90°.
+Afin détecter un sol malgré une pente, il faut donc prévoir une tolérance. En mettant de 45 à 135, je permets l'utilisation de pentes jusqu'à +/- 45° qui seront détectées comme des sols.
+
 ## Les Input
 
 Les champs _____InputName, sont des noms d'input que vous pouvez retrouver dans l'Input Manager.
@@ -54,3 +65,96 @@ Vous pouvez modifier un axe existant ou créer un nouvel axe en sélectionnant u
 - et puis renseigner cet axe sur votre player dans le bon champs _____InputName
 
 Attention, si il existe des axe `Submit` et `Cancel`, veillez à ne pas les supprimer/modifier.
+
+# Paramètres
+## GLOBAL
+![](https://i.imgur.com/9LcKAY0.png)
+
+**Default Collider:** Le collider à utiliser en temps normal (idle/run). _Veillez bien à ce que le **isTrigger** soit décoché !_
+
+**Default Gravity Scale:** Multiplicateur de la gravité en temps normal (hors eau)
+
+## MOVE
+![](https://i.imgur.com/nowK3hx.png)
+
+**Horizontal Inpur Name:** Nom de l'axe (dans l'input manager) permettant de bouger horizontalement
+
+**AutoMove:** si coché, le player avancera automatiquement (indépendant de l'input déclaré avant)
+
+**Run Speed:** Vitesse de déplacement de votre player 
+
+## DASH
+![](https://i.imgur.com/F1wTtCN.png)
+
+**Allow Dashing:** à cocher si vous souhaitez permettre au player de dasher
+
+**Dash Input Name:** Nom de l'axe (dans l'input manager) permettant de dasher
+
+**Dash Speed:** Vitesse du player quand on dash
+
+**Dash Max Duration:** Durée maximale de dash
+
+**Dash Cool Down Time:** Temps d'attente (en secondes) avant de pouvoir refaire un dash
+
+## JUMP
+![](https://i.imgur.com/kZ3INJJ.png)
+
+**Jump Input Name:** Nom de l'axe (dans l'input manager) permettant de sauter
+
+**Jump Speed:** Vitesse de saut (à quelle vitesse est-ce qu'on bouge verticalement quand on saute?)
+
+**Max Jump Count:** Nombre de saut successifs autorisés. Le premier doit se faire à partir d'un sol et le nombre de sauts effectués se remet à 0 dès qu'on touche le sol.
+
+LONG JUMP
+
+**Allow Long Jump:** Permettre de contrôler la puissance de saut en liant celui-ci au temps de pression de la touche
+
+**Long Jump Max Duration:** Durée maximale (en secondes) d'un long jump
+
+## SLIDING
+![](https://i.imgur.com/Rxryqmo.png)
+
+**Allow Sliding:** à cocher si vous souhaitez permettre au player de glisser
+
+**Sliding Input Name:** Nom de l'axe (dans l'input manager) permettant de glisser
+
+**Sliding Collider:** Collider à utiliser quand le player glisse. _Veillez bien à ce que le **isTrigger** soit décoché !_
+
+**Sliding Deceleration:** Facteur de ralentissement quand vous glisser _(pas de ralentissement 0 ... 5 ralentissement maximale)_
+
+## CROUCHING
+![](https://i.imgur.com/IeTSyiT.png)
+
+**Allow Crouching:** à cocher si vous souhaitez permettre au player de se mettre accroupi (le player s'arrête quand il se met accroupi).
+
+**Crouch Input Name:** Nom de l'axe (dans l'input manager) permettant de se mettre accroupi.
+
+**Crouching Collider:** Collider à utiliser quand le player est accroupi. _Veillez bien à ce que le **isTrigger** soit décoché !_
+
+## WATER & LADDER
+![](https://i.imgur.com/re5mR8R.png)
+
+**Vertical Input Name:** Nom de l'axe (dans l'input manager) permettant de monter/descendre
+
+**Gravity scale in water:** le multiplicateur de gravité à utiliser dans l'eau
+
+**Max Water Speed:** Vitesse dans l'eau.<br>
+x : horizontal
+y : vertical
+
+**Ladder Speed:** Vitesse de déplacement sur une échelle
+
+## GROUND
+![](https://i.imgur.com/wxo9gt8.png)
+
+**Ground Mask:** La liste des layers devant être pris en compte pour la détection des sol (votre sol doit avoir ce Layer de défini sur le GameObject).
+
+![](https://i.imgur.com/uZdLQZa.png)
+
+**Ground Normal Angles:** Intevalle d'angles de la normal de la surface étant interprété comme un sol.
+
+![](https://i.imgur.com/sKfPf3e.png)<br>
+
+45° = sol en pente descendante (vu de gauche à droite)<br>
+90° = sol plat<br>
+135°= sol en pente ascendente  (vu de gauche à droite)<br>
