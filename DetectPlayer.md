@@ -32,6 +32,13 @@ Vous pouvez faire en sorte que la détection ne fonctionnera que 1 seul fois en 
 
 # Variantes
 ## DetectPlayerAndWaitForInput
+
+Version spécifique du [Detect Player](https://github.com/l3di/1p/wiki/DetectPlayer) permettant de définir une zone d'interaction indépendante du `PlayerController`. Dès que le player rentre dans la zone de détection, il est possible d'interagir avec un bouton (`InputName`) préalablement défini dans le **InputManager**. Dès que l'input a été détecté, l'évènement (`OnInputWhileInArea`) présent sera déclenchée. Cet évènement ne transmets aucun paramètre dynamiquement.
+
+Finalement, vous pouvez choisir si cet évènement ne peut être que lancé 1x (`OnlyAllowEventOnce`) ou de façon illimité,tant qu'on est dans la zone.
+
+![](https://i.imgur.com/ly5ZfbC.png)
+
 ## DetectPlayerInWater
 _(anciennement `Water`)_
 
@@ -51,3 +58,11 @@ Version spécifique du [Detect Player](https://github.com/l3di/1p/wiki/DetectPla
 Les évènements vous permettent d'effectuer d'autres actions lors de la détection.
 
 ## DetectPlayerPickup
+
+Version spécifique du [Detect Player](https://github.com/l3di/1p/wiki/DetectPlayer) pour un collectable/pickup. Il nécessite des informations complémentaires sur l'objet collectable afin de pouvoir les transmettre au Player. Ces informations se situent sous le titre **PICKUP**:
+* l'identifiant (`id`)
+* la quantité à ajouter à l'inventaire (`count`)
+
+Vous pouvez également indiquer si après la collecte l'objet collectable doit être détruit (`DestroyOnPickup`).
+
+![](https://i.imgur.com/6VvciTn.png)
