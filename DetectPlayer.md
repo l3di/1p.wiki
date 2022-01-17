@@ -29,3 +29,11 @@ L'évenement ne fourni pas de paramètre, il n'y a donc pas d'appels dynamiques 
 
 ## Only Work Once
 Vous pouvez faire en sorte que la détection ne fonctionnera que 1 seul fois en cochant `Only Work Once`
+
+# Variantes
+## DetectPlayerAndWaitForInput
+## DetectPlayerInWater
+_(anciennement `Water`)_
+## DetectPlayerOnLadder
+_(anciennement `Ladder`)_
+## DetectPlayerPickup
