@@ -158,3 +158,8 @@ y : vertical
 45° = sol en pente descendante (vu de gauche à droite)<br>
 90° = sol plat<br>
 135°= sol en pente ascendente  (vu de gauche à droite)<br>
+
+## INVENTORY
+![](https://i.imgur.com/Ng9GpV8.png)
+
+![](https://i.imgur.com/sa1EFC5.png)
