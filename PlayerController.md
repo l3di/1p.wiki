@@ -1,5 +1,3 @@
-**en cours de construction**
-
 # Prérequis
 
 Attention, l'utilisation du PlayerController est associé à une préparation de votre Player et de des paramètres de votre projets avant qu'il puisse fonctionner correctement.
@@ -161,19 +159,49 @@ y : vertical
 
 ## INVENTORY
 ### Descriptif
-L'inventaire permet de collecter des objet et de les utiliser.
+L'inventaire permet de:
+- collecter des objets
+- d'utiliser les objets collectés avec un bouton spécifique par type d'objet collecté.
 
-### Principe
-L'inventaire permet au `PlayerController` de collecter des items ayant le composant `DetectPlayerPickup`
-Sur le DetectPlayerPickup il faudra renseigner l'identifiant de l'objet collecté (= le mot clé qui le représente) et un nombre de cet item que ça ajoutera à votre inventaire quand vous le collectez.
-
-Le DetectPlayerPickup est basé sur le DetectPlayer, pour collecter l'item il suffit donc de rentrer dans la zone du trigger.
+### Paramétrage
 
 ![](https://i.imgur.com/HOX1EPO.png)
 
+Pour pouvoir collecter un item, il vous faut
 
+- Sur l'item Collectable : 
+  * Un composant [DetectPlayerPickup](https://github.com/l3di/1p/wiki/DetectPlayer#detectplayerpickup), basé sur le DetectPlayer.<br>
+    `id`: l'identifiant de l'objet collecté (= le mot clé qui le représente)<br>
+    `count`: le nombre de cet item que ça ajoutera à votre inventaire quand vous le collecterez.
+
+- Dans vos ressources:
+  * Créer un ScriptableObject `IntObject`, qui contiendra le nombre de ce collectable que vous avez dans vos ressources
+  * Créer un ScriptableObject d'inventaire par type d'objet collectable (ex. HandWeaponObject), accéssible par **Create > ScriptableObject > Inventory**<br>
+
+- Sur le ScriptableObject d'inventaire:
+  * `id`: l'identifiant de l'object pouvant être collecté (identique à celui sur le DetectPlayerPickup)
+  * `Max Count`: le nombre maximal de cet objet pouvant être présent dans l'inventaire (indiquez -1 si il n'y a pas de limite)
+  * `Consume On Use`: le nombre d'items devant être consommé/enlevé à chaque utilisation
+  * ANIMATION - `Parameter Type`: le type de paramètre devant être géré dans l'animator (Bool ou Trigger)
+  * ANIMATION - `Parameter Name`: le nom du paramètre devant être géré dans l'animator
+  * INPUT - `Name`: Nom de du bouton dans l'InputManager permettant d'utiliser l'item
+  * INPUT - `Type`: A quel moment l'action doit être déclenché (DOWN, UP, HOLD)
+  * BOOL PARAMETER - `Duration`: Dans le cas d'un paramètre booléen, pendent combien de temps doit-il rester vrai
 
 ![](https://i.imgur.com/sa1EFC5.png)
+
+**- Sur votre PlayerController:**
+  * `Size`: Agrandir la valeur Size de l'inventaire de 1 (pour créer un emplacement supplémentaire), **le reste est à faire dans cet élément supplémentaire**
+  * `Count`: Y renseigner le IntObject crée dans vos ressources pour ce type d'objet
+  * `ItemDetails`: Y renseigner le InventoryObject crée dans vos ressources pour ce type d'objet
+  * `Collider2D`: Y renseigner un collider qui doit être utilisé pour détecter la présence de quelque chose qu'on puisse frapper (cela vous permet de définir la zone d'action de l'attaque)
+  * `Detect Triggers`: Indiquer si vous souhaitez pouvoir détecter des trigger (sinon ce ne seront que les objets avec le IsTrigger de décoché qui seront détectés).
+  * `LayerMask`: Indiquer quels layers doivent être vérifié pour l'interaction
+  * `On Using Item`: Evenement appelé lorsque l'item en question est utilisé
+  * `On Stop Using Item`: Evenement appelé lorsque l'item en question arrête d'être utilisé (que appelé si une certaine durée d'utilisation > 0 est prédéfinie)
+
+
+
 
 
 
