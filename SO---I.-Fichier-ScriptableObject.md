@@ -1,11 +1,16 @@
 # Création
 
-Il y a actuellement 5 types de valeurs que vous pouvez gérer par un scriptable object:
+Il y a actuellement 6 types de valeurs de base que vous pouvez gérer par un scriptable object:
 * Bool: un booléen (vrai/faux)
 * Float: une valeur numérique à virgule (ex. 1.5)
 * Int: un valeur numérique entière (ex. 5)
 * String: une lettre/un mot/une phrase (ex. "Niveau1")
 * StringList: une liste de string
+* Vector3: un vecteur 3 (x,y,z)
+
+Ainsi qu'un certain nombre plus avancés:
+* InventoryItem: Un objet qui permet de décrire la gestion d'un item (dans notre inventaire et à l'usage)
+* HandWeapon: un item d'inventaire spécifique pour les armes de poing
 
 Vous pouvez créer chacun de ces types de scriptableObject par le menu `Assets > Create > ScriptableObject > `
 
