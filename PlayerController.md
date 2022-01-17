@@ -160,6 +160,14 @@ y : vertical
 135°= sol en pente ascendente  (vu de gauche à droite)<br>
 
 ## INVENTORY
-![](https://i.imgur.com/Ng9GpV8.png)
+![](https://i.imgur.com/HOX1EPO.png)
+
+
 
 ![](https://i.imgur.com/sa1EFC5.png)
+
+
+
+
+
+![](https://i.imgur.com/QMPX8oC.png)
