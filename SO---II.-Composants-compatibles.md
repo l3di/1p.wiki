@@ -107,3 +107,6 @@ Permet de compter ou décompter du temps, en combinaison avec le composant Float
 ### Actions disponibles
 `SavePosition` : Sauvegarde la position du checkpoint actuel (automatique quand le player rentre dans le trigger).<br>
 `ResetPosition` : Applique la dernière position sauvegardée à l'objet renseigné.
+
+### Recharger la position après un rechargement de la scène
+Si vous souhaitez recharger la position du dernier checkpoint au chargement de la scène, vous pouvez placer le composant `CheckPointCheckOnLoad` sur votre player et y renseigner le `Vector3Object` (ScriptableObject) qui contient cette position.
