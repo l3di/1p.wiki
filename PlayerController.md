@@ -160,6 +160,15 @@ y : vertical
 135°= sol en pente ascendente  (vu de gauche à droite)<br>
 
 ## INVENTORY
+### Descriptif
+L'inventaire permet de collecter des objet et de les utiliser.
+
+### Principe
+L'inventaire permet au `PlayerController` de collecter des items ayant le composant `DetectPlayerPickup`
+Sur le DetectPlayerPickup il faudra renseigner l'identifiant de l'objet collecté (= le mot clé qui le représente) et un nombre de cet item que ça ajoutera à votre inventaire quand vous le collectez.
+
+Le DetectPlayerPickup est basé sur le DetectPlayer, pour collecter l'item il suffit donc de rentrer dans la zone du trigger.
+
 ![](https://i.imgur.com/HOX1EPO.png)
 
 
